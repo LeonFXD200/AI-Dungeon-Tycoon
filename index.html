@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Dungeon Shop Tycoon</title>
+  <meta name="description" content="Run a magical item shop beside a deadly dungeon and sell gear to AI-driven heroes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="brand">
+        <span class="brand-mark">🏪</span>
+        <span class="brand-name">Dungeon Shop Tycoon</span>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="topbar-actions">
+        <button id="btn-save" class="ghost" title="Save game">💾 Save</button>
+        <button id="btn-help" class="ghost" title="How to play">❔ Help</button>
+        <button id="btn-reset" class="ghost danger" title="Start over">↺ Reset</button>
+      </div>
+    </header>
+
+    <main id="screen"></main>
+
+    <aside id="logpanel">
+      <div class="log-header">📜 Shop Ledger</div>
+      <div id="log"></div>
+    </aside>
+  </div>
+
+  <div id="modal-layer" class="hidden">
+    <div id="modal"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/heroes.js"></script>
+  <script src="js/dungeon.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
